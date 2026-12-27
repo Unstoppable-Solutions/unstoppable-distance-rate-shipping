@@ -1,0 +1,86 @@
+/**
+ * Fulfillment Toggle Styles
+ *
+ * Styles for pickup/delivery toggle on cart and checkout.
+ */
+
+.udrs-fulfillment-toggle {
+    margin-bottom: 20px;
+}
+
+.udrs-fulfillment-options {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.udrs-fulfillment-option {
+    display: block;
+    position: relative;
+    padding: 15px;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    background: #fff;
+}
+
+.udrs-fulfillment-option:hover {
+    border-color: #999;
+}
+
+.udrs-fulfillment-option.active {
+    border-color: #2271b1;
+    background: #f0f7fc;
+}
+
+.udrs-fulfillment-option input[type="radio"] {
+    position: absolute;
+    opacity: 0;
+    pointer-events: none;
+}
+
+.udrs-option-content {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.udrs-option-icon {
+    font-size: 24px;
+    line-height: 1;
+}
+
+.udrs-option-label {
+    font-weight: 600;
+    font-size: 15px;
+    flex: 1;
+}
+
+.udrs-option-price {
+    font-weight: 500;
+    color: #2271b1;
+}
+
+.udrs-option-address {
+    display: block;
+    margin-top: 8px;
+    font-size: 13px;
+    color: #666;
+    padding-left: 36px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .udrs-fulfillment-option {
+        padding: 12px;
+    }
+
+    .udrs-option-icon {
+        font-size: 20px;
+    }
+
+    .udrs-option-label {
+        font-size: 14px;
+    }
+}

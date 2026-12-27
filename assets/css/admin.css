@@ -1,0 +1,461 @@
+/**
+ * Unstoppable Distance Rate Shipping - Admin Styles
+ *
+ * @package Unstoppable_Distance_Rate_Shipping
+ */
+
+/* ==========================================================================
+   General Layout
+   ========================================================================== */
+
+.udrs-wrap {
+    max-width: 1200px;
+}
+
+.udrs-wrap h1 {
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+/* ==========================================================================
+   Tab Navigation
+   ========================================================================== */
+
+.udrs-tabs-nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0;
+    margin: 0 0 20px 0;
+    background: #fff;
+    border: 1px solid #c3c4c7;
+    border-radius: 4px;
+    overflow: hidden;
+}
+
+.udrs-tab-link {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 14px 20px;
+    text-decoration: none;
+    color: #50575e;
+    font-size: 14px;
+    font-weight: 500;
+    border-right: 1px solid #c3c4c7;
+    transition: all 0.15s ease;
+}
+
+.udrs-tab-link:last-child {
+    border-right: none;
+}
+
+.udrs-tab-link:hover {
+    background: #f6f7f7;
+    color: #2271b1;
+}
+
+.udrs-tab-link.active {
+    background: #2271b1;
+    color: #fff;
+}
+
+.udrs-tab-link .dashicons {
+    font-size: 18px;
+    width: 18px;
+    height: 18px;
+}
+
+/* ==========================================================================
+   Cards
+   ========================================================================== */
+
+.udrs-card {
+    background: #fff;
+    border: 1px solid #c3c4c7;
+    border-radius: 4px;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+.udrs-card h3 {
+    margin-top: 0;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.udrs-card h3 .dashicons {
+    color: #2271b1;
+}
+
+/* ==========================================================================
+   Dashboard
+   ========================================================================== */
+
+.udrs-dashboard .udrs-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+}
+
+.udrs-stats-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.udrs-stats-table td {
+    padding: 8px 0;
+    border-bottom: 1px solid #f0f0f1;
+}
+
+.udrs-stats-table tr:last-child td {
+    border-bottom: none;
+}
+
+.udrs-stats-table td:last-child {
+    text-align: right;
+}
+
+.udrs-feature-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.udrs-feature-list li {
+    padding: 6px 0;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.udrs-feature-list .dashicons-yes-alt {
+    color: #00a32a;
+}
+
+/* ==========================================================================
+   Settings Form
+   ========================================================================== */
+
+.udrs-settings .form-table th {
+    width: 200px;
+    padding-left: 0;
+}
+
+.udrs-settings .form-table td {
+    padding-left: 0;
+}
+
+.udrs-settings .form-table input[type="text"],
+.udrs-settings .form-table input[type="number"],
+.udrs-settings .form-table select {
+    width: 100%;
+    max-width: 400px;
+}
+
+.udrs-settings .description {
+    color: #646970;
+    font-size: 13px;
+    margin-top: 4px;
+}
+
+#udrs-api-test-result {
+    display: inline-block;
+    margin-left: 10px;
+    padding: 4px 10px;
+    border-radius: 3px;
+    font-size: 13px;
+}
+
+#udrs-api-test-result.success {
+    background: #d4edda;
+    color: #155724;
+}
+
+#udrs-api-test-result.error {
+    background: #f8d7da;
+    color: #721c24;
+}
+
+/* ==========================================================================
+   Test Tool
+   ========================================================================== */
+
+.udrs-test-form {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+    margin-bottom: 20px;
+}
+
+.udrs-test-column h4 {
+    margin-top: 0;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #f0f0f1;
+}
+
+.udrs-test-column p {
+    margin-bottom: 15px;
+}
+
+.udrs-test-column label {
+    display: block;
+    font-weight: 500;
+    margin-bottom: 5px;
+    color: #1d2327;
+}
+
+.udrs-test-column input,
+.udrs-test-column select {
+    width: 100%;
+    max-width: 100%;
+}
+
+.udrs-test-options {
+    display: flex;
+    gap: 20px;
+    padding: 15px;
+    background: #f6f7f7;
+    border-radius: 4px;
+    margin-bottom: 20px;
+}
+
+.udrs-test-options p {
+    margin: 0;
+    flex: 1;
+}
+
+.udrs-test-options label {
+    display: block;
+    font-weight: 500;
+    margin-bottom: 5px;
+}
+
+.udrs-test-options select {
+    width: 100%;
+}
+
+#udrs-run-test {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+#udrs-run-test .dashicons {
+    font-size: 20px;
+    width: 20px;
+    height: 20px;
+}
+
+#udrs-test-results {
+    margin-top: 20px;
+    padding: 20px;
+    background: #f0f6fc;
+    border: 1px solid #c3c4c7;
+    border-radius: 4px;
+}
+
+#udrs-test-results h4 {
+    margin-top: 0;
+    color: #2271b1;
+}
+
+.udrs-result-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+}
+
+.udrs-result-item {
+    background: #fff;
+    padding: 15px;
+    border-radius: 4px;
+    border: 1px solid #e2e4e7;
+}
+
+.udrs-result-item label {
+    display: block;
+    font-size: 12px;
+    color: #646970;
+    text-transform: uppercase;
+    margin-bottom: 5px;
+}
+
+.udrs-result-item .value {
+    font-size: 18px;
+    font-weight: 600;
+    color: #1d2327;
+}
+
+.udrs-result-item .value.success {
+    color: #00a32a;
+}
+
+.udrs-result-item .value.warning {
+    color: #dba617;
+}
+
+.udrs-result-addresses {
+    margin-top: 20px;
+    padding-top: 20px;
+    border-top: 1px solid #c3c4c7;
+}
+
+.udrs-result-addresses h5 {
+    margin: 0 0 10px 0;
+}
+
+.udrs-result-addresses p {
+    margin: 5px 0;
+    color: #646970;
+}
+
+/* ==========================================================================
+   Logs
+   ========================================================================== */
+
+.udrs-logs .widefat {
+    margin-top: 15px;
+}
+
+.udrs-logs .widefat td {
+    vertical-align: top;
+}
+
+.udrs-logs details {
+    margin-top: 5px;
+}
+
+.udrs-logs details summary {
+    cursor: pointer;
+    color: #2271b1;
+    font-size: 12px;
+}
+
+.udrs-logs details pre {
+    max-height: 200px;
+    overflow: auto;
+}
+
+/* ==========================================================================
+   Footer
+   ========================================================================== */
+
+.udrs-footer {
+    margin-top: 30px;
+    padding-top: 20px;
+    border-top: 1px solid #c3c4c7;
+    color: #646970;
+}
+
+.udrs-footer a {
+    color: #2271b1;
+    text-decoration: none;
+}
+
+.udrs-footer a:hover {
+    text-decoration: underline;
+}
+
+/* ==========================================================================
+   Responsive
+   ========================================================================== */
+
+@media (max-width: 960px) {
+    .udrs-tabs-nav {
+        flex-direction: column;
+    }
+
+    .udrs-tab-link {
+        border-right: none;
+        border-bottom: 1px solid #c3c4c7;
+    }
+
+    .udrs-tab-link:last-child {
+        border-bottom: none;
+    }
+
+    .udrs-test-form {
+        grid-template-columns: 1fr;
+    }
+
+    .udrs-test-options {
+        flex-direction: column;
+    }
+}
+
+@media (max-width: 782px) {
+    .udrs-dashboard .udrs-cards {
+        grid-template-columns: 1fr;
+    }
+
+    .udrs-settings .form-table th {
+        width: 100%;
+        display: block;
+        padding-bottom: 5px;
+    }
+
+    .udrs-settings .form-table td {
+        display: block;
+        padding-left: 0;
+    }
+}
+
+/* ==========================================================================
+   Loading States
+   ========================================================================== */
+
+.udrs-loading {
+    opacity: 0.6;
+    pointer-events: none;
+}
+
+.udrs-spinner {
+    display: inline-block;
+    width: 20px;
+    height: 20px;
+    border: 2px solid #f3f3f3;
+    border-top: 2px solid #2271b1;
+    border-radius: 50%;
+    animation: udrs-spin 1s linear infinite;
+}
+
+@keyframes udrs-spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+/* ==========================================================================
+   Alerts
+   ========================================================================== */
+
+.udrs-alert {
+    padding: 12px 15px;
+    border-radius: 4px;
+    margin-bottom: 15px;
+}
+
+.udrs-alert-success {
+    background: #d4edda;
+    border: 1px solid #c3e6cb;
+    color: #155724;
+}
+
+.udrs-alert-error {
+    background: #f8d7da;
+    border: 1px solid #f5c6cb;
+    color: #721c24;
+}
+
+.udrs-alert-warning {
+    background: #fff3cd;
+    border: 1px solid #ffeeba;
+    color: #856404;
+}
+
+.udrs-alert-info {
+    background: #d1ecf1;
+    border: 1px solid #bee5eb;
+    color: #0c5460;
+}

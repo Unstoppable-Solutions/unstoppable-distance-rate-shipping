@@ -1,0 +1,540 @@
+/**
+ * Unstoppable Distance Rate Shipping - Onboarding Styles
+ *
+ * @package Unstoppable_Distance_Rate_Shipping
+ */
+
+/* ==========================================================================
+   Welcome Notice
+   ========================================================================== */
+
+.udrs-welcome-notice {
+    border-left-color: #2271b1;
+}
+
+.udrs-welcome-notice .dashicons-location-alt {
+    background: #f0f6fc;
+    padding: 8px;
+    border-radius: 50%;
+}
+
+/* ==========================================================================
+   Modal Overlay
+   ========================================================================== */
+
+.udrs-modal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 100000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.udrs-modal-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.7);
+}
+
+/* ==========================================================================
+   Modal Container
+   ========================================================================== */
+
+.udrs-modal-container {
+    position: relative;
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+    width: 90%;
+    max-width: 700px;
+    max-height: 90vh;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+}
+
+/* ==========================================================================
+   Modal Header
+   ========================================================================== */
+
+.udrs-modal-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 25px;
+    background: #2271b1;
+    color: #fff;
+}
+
+.udrs-modal-header h2 {
+    margin: 0;
+    font-size: 18px;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #fff;
+}
+
+.udrs-modal-header .dashicons {
+    font-size: 24px;
+    width: 24px;
+    height: 24px;
+}
+
+.udrs-modal-close {
+    background: transparent;
+    border: none;
+    color: #fff;
+    font-size: 28px;
+    cursor: pointer;
+    padding: 0;
+    line-height: 1;
+    opacity: 0.8;
+    transition: opacity 0.2s;
+}
+
+.udrs-modal-close:hover {
+    opacity: 1;
+}
+
+/* ==========================================================================
+   Progress Bar
+   ========================================================================== */
+
+.udrs-modal-progress {
+    padding: 15px 25px;
+    background: #f6f7f7;
+    border-bottom: 1px solid #dcdcde;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.udrs-progress-bar {
+    flex: 1;
+    height: 8px;
+    background: #dcdcde;
+    border-radius: 4px;
+    overflow: hidden;
+}
+
+.udrs-progress-fill {
+    height: 100%;
+    background: linear-gradient(90deg, #2271b1, #135e96);
+    border-radius: 4px;
+    transition: width 0.3s ease;
+}
+
+.udrs-progress-text {
+    font-size: 13px;
+    color: #50575e;
+    white-space: nowrap;
+}
+
+/* ==========================================================================
+   Modal Body
+   ========================================================================== */
+
+.udrs-modal-body {
+    padding: 25px;
+    overflow-y: auto;
+    flex: 1;
+}
+
+/* ==========================================================================
+   Wizard Steps
+   ========================================================================== */
+
+.udrs-wizard-step {
+    display: none;
+}
+
+.udrs-wizard-step.active {
+    display: block;
+    animation: udrs-fade-in 0.3s ease;
+}
+
+@keyframes udrs-fade-in {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.udrs-step-icon {
+    width: 60px;
+    height: 60px;
+    background: linear-gradient(135deg, #2271b1, #135e96);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 20px;
+}
+
+.udrs-step-icon .dashicons {
+    font-size: 30px;
+    width: 30px;
+    height: 30px;
+    color: #fff;
+}
+
+.udrs-wizard-step h3 {
+    text-align: center;
+    margin: 0 0 20px;
+    font-size: 20px;
+    color: #1d2327;
+}
+
+.udrs-step-content {
+    max-width: 100%;
+}
+
+.udrs-step-content p {
+    color: #50575e;
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+/* ==========================================================================
+   Info Boxes
+   ========================================================================== */
+
+.udrs-info-box,
+.udrs-warning-box,
+.udrs-tip-box,
+.udrs-success-box {
+    padding: 15px 20px;
+    border-radius: 6px;
+    margin: 20px 0;
+}
+
+.udrs-info-box {
+    background: #f0f6fc;
+    border: 1px solid #c3c4c7;
+}
+
+.udrs-info-box h4,
+.udrs-warning-box h4,
+.udrs-tip-box h4,
+.udrs-success-box h4 {
+    margin: 0 0 10px;
+    font-size: 14px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.udrs-info-box h4 .dashicons {
+    color: #2271b1;
+}
+
+.udrs-info-box p,
+.udrs-warning-box p,
+.udrs-tip-box p,
+.udrs-success-box p {
+    margin: 0;
+}
+
+.udrs-info-box ul,
+.udrs-warning-box ul,
+.udrs-tip-box ul,
+.udrs-success-box ul {
+    margin: 10px 0 0 20px;
+    padding: 0;
+}
+
+.udrs-info-box li,
+.udrs-warning-box li,
+.udrs-tip-box li,
+.udrs-success-box li {
+    margin-bottom: 5px;
+    color: #50575e;
+}
+
+.udrs-warning-box {
+    background: #fcf9e8;
+    border: 1px solid #dba617;
+}
+
+.udrs-warning-box h4 .dashicons {
+    color: #dba617;
+}
+
+.udrs-tip-box {
+    background: #edfaef;
+    border: 1px solid #00a32a;
+}
+
+.udrs-tip-box h4 .dashicons {
+    color: #00a32a;
+}
+
+.udrs-success-box {
+    background: #edfaef;
+    border: 1px solid #00a32a;
+}
+
+.udrs-success-box h4 .dashicons {
+    color: #00a32a;
+}
+
+/* ==========================================================================
+   Steps List
+   ========================================================================== */
+
+.udrs-steps-list {
+    counter-reset: step-counter;
+    list-style: none;
+    padding: 0;
+    margin: 20px 0;
+}
+
+.udrs-steps-list li {
+    position: relative;
+    padding: 0 0 20px 50px;
+    margin-bottom: 0;
+    border-left: 2px solid #dcdcde;
+    margin-left: 15px;
+}
+
+.udrs-steps-list li:last-child {
+    border-left-color: transparent;
+    padding-bottom: 0;
+}
+
+.udrs-steps-list li::before {
+    counter-increment: step-counter;
+    content: counter(step-counter);
+    position: absolute;
+    left: -16px;
+    top: 0;
+    width: 30px;
+    height: 30px;
+    background: #2271b1;
+    color: #fff;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+.udrs-steps-list li strong {
+    display: block;
+    color: #1d2327;
+    margin-bottom: 5px;
+}
+
+.udrs-steps-list li p {
+    margin: 0;
+    color: #646970;
+    font-size: 13px;
+}
+
+/* ==========================================================================
+   Config Grid
+   ========================================================================== */
+
+.udrs-config-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+    margin: 20px 0;
+}
+
+.udrs-config-item {
+    background: #f6f7f7;
+    padding: 15px;
+    border-radius: 6px;
+    border: 1px solid #dcdcde;
+}
+
+.udrs-config-item h4 {
+    margin: 0 0 8px;
+    font-size: 14px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #1d2327;
+}
+
+.udrs-config-item h4 .dashicons {
+    color: #2271b1;
+}
+
+.udrs-config-item p {
+    margin: 0;
+    font-size: 13px;
+    color: #646970;
+}
+
+/* ==========================================================================
+   Screenshot Mock
+   ========================================================================== */
+
+.udrs-screenshot-placeholder {
+    margin: 20px 0;
+}
+
+.udrs-screenshot-mock {
+    background: #fff;
+    border: 1px solid #c3c4c7;
+    border-radius: 4px;
+    overflow: hidden;
+    max-width: 400px;
+    margin: 0 auto;
+}
+
+.udrs-screenshot-mock .mock-header {
+    background: #f6f7f7;
+    padding: 12px 15px;
+    font-weight: 600;
+    border-bottom: 1px solid #c3c4c7;
+    font-size: 14px;
+}
+
+.udrs-screenshot-mock .mock-row {
+    display: flex;
+    align-items: center;
+    padding: 12px 15px;
+    gap: 10px;
+}
+
+.udrs-screenshot-mock .mock-icon {
+    font-size: 18px;
+}
+
+.udrs-screenshot-mock .mock-name {
+    flex: 1;
+    font-size: 13px;
+}
+
+.udrs-screenshot-mock .mock-edit {
+    color: #2271b1;
+    font-size: 13px;
+    cursor: pointer;
+}
+
+/* ==========================================================================
+   Help Links
+   ========================================================================== */
+
+.udrs-help-links {
+    margin-top: 20px;
+    padding-top: 20px;
+    border-top: 1px solid #dcdcde;
+}
+
+.udrs-help-links p {
+    margin-bottom: 10px;
+}
+
+.udrs-help-links ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.udrs-help-links li {
+    margin-bottom: 5px;
+}
+
+.udrs-help-links a {
+    color: #2271b1;
+    text-decoration: none;
+}
+
+.udrs-help-links a:hover {
+    text-decoration: underline;
+}
+
+/* ==========================================================================
+   Modal Footer
+   ========================================================================== */
+
+.udrs-modal-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px 25px;
+    background: #f6f7f7;
+    border-top: 1px solid #dcdcde;
+}
+
+.udrs-modal-footer-right {
+    display: flex;
+    gap: 10px;
+}
+
+.udrs-modal-footer .button {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.udrs-modal-footer .button .dashicons {
+    font-size: 16px;
+    width: 16px;
+    height: 16px;
+}
+
+.udrs-wizard-prev .dashicons {
+    margin-right: 3px;
+}
+
+.udrs-wizard-next .dashicons,
+.udrs-wizard-finish .dashicons {
+    margin-left: 3px;
+}
+
+/* ==========================================================================
+   Responsive
+   ========================================================================== */
+
+@media (max-width: 782px) {
+    .udrs-modal-container {
+        width: 95%;
+        max-height: 95vh;
+    }
+
+    .udrs-modal-header {
+        padding: 15px 20px;
+    }
+
+    .udrs-modal-body {
+        padding: 20px;
+    }
+
+    .udrs-config-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .udrs-modal-footer {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .udrs-modal-footer .button {
+        width: 100%;
+        justify-content: center;
+    }
+
+    .udrs-modal-footer-right {
+        width: 100%;
+        flex-direction: column;
+    }
+}

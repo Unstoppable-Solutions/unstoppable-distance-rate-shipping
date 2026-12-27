@@ -1,0 +1,51 @@
+*** Unstoppable Distance Rate Shipping for WooCommerce Changelog ***
+
+2024-12-29 - version 1.0.4
+* Feature - Added setup wizard for first-time users
+* Feature - 5-step tutorial explaining shipping zones and configuration
+* Feature - Welcome notice on admin dashboard
+* Feature - Keyboard navigation in wizard (arrow keys, Escape)
+* Tweak - Helps users avoid common shipping zone mistakes
+
+2024-12-29 - version 1.0.3
+* Feature - Added Photon geocoder (Komoot) as automatic fallback
+* Fix - Resolves 403 errors from Nominatim on certain hosting environments
+* Tweak - Photon fallback is automatic when Nominatim fails
+
+2024-12-29 - version 1.0.2
+* Fix - Improved Nominatim API compliance with proper User-Agent and Referer headers
+* Fix - Added admin email to User-Agent for Nominatim identification (per usage policy)
+* Fix - Improved OSRM request headers for better reliability
+
+2024-12-29 - version 1.0.1
+* Compatibility - Added WooCommerce HPOS (High-Performance Order Storage) support
+* Compatibility - Added WooCommerce Cart/Checkout Blocks support
+
+2024-12-29 - version 1.0.0
+* Initial release
+* Feature - OSRM distance calculation (free, no API key required)
+* Feature - Google Maps Distance Matrix integration (optional)
+* Feature - Nominatim geocoding for address resolution
+* Feature - Google Geocoding support (optional)
+* Feature - Three pricing modes: Flat rate, Base + Per Mile/Km, Tiered
+* Feature - Tiered distance pricing table with unlimited tiers
+* Feature - Minimum and maximum distance constraints
+* Feature - Free shipping threshold by cart subtotal
+* Feature - Maximum shipping cost cap
+* Feature - Haversine (straight-line) distance fallback
+* Feature - 7-day caching for geocode and distance results
+* Feature - Configurable cache duration
+* Feature - Built-in test tool for distance verification
+* Feature - Debug logging with WooCommerce logger integration
+* Feature - Options Studio integration for unified admin menu
+* Feature - Full WooCommerce Shipping Zones support
+* Feature - Miles and kilometers unit support
+* Feature - Fallback cost when over maximum distance
+* Feature - Clear cache functionality
+* Feature - Cache statistics dashboard
+* Tweak - Respects Nominatim rate limits (1 request/second)
+* Tweak - Secure API key handling (not logged)
+* Tweak - WordPress Coding Standards compliant
+* Compatibility - WordPress 6.0+
+* Compatibility - WooCommerce 7.0+
+* Compatibility - PHP 7.4+
